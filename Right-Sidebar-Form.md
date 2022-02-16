@@ -181,3 +181,5 @@ Add the following CSS to the site and update to the desired styles, if adding in
     padding-right: 0;
 } 
 ```
+
+Final step is to generate shortcode, name it "Default" and its ready to use.
